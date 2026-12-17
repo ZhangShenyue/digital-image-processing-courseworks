@@ -1,0 +1,12 @@
+{
+  "python": "3.13.9",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "opencv": "4.10.0",
+  "matplotlib": "3.10.6",
+  "pywt": "1.8.0",
+  "scikit-image": "0.25.2",
+  "root": "D:\\数字图像\\课程报告",
+  "pandas": "2.3.3"
+}

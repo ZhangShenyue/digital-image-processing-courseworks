@@ -1,0 +1,7 @@
+numpy>=1.26
+scipy>=1.11
+opencv-python-headless>=4.8
+matplotlib>=3.8
+PyWavelets>=1.5
+scikit-image>=0.22
+pandas>=2.1

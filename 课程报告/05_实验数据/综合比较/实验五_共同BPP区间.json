@@ -1,0 +1,56 @@
+[
+  {
+    "image": "Mandrill",
+    "bpp_min": 1.136,
+    "bpp_max": 4.6185,
+    "targets": [
+      1.6584,
+      2.8773,
+      4.0961
+    ],
+    "points": [
+      {
+        "target_bpp": 1.6584,
+        "max_error_pct": 1.519,
+        "within_3pct": true
+      },
+      {
+        "target_bpp": 2.8773,
+        "max_error_pct": 2.518,
+        "within_3pct": true
+      },
+      {
+        "target_bpp": 4.0961,
+        "max_error_pct": 2.31,
+        "within_3pct": true
+      }
+    ]
+  },
+  {
+    "image": "Peppers",
+    "bpp_min": 0.5117,
+    "bpp_max": 2.8801,
+    "targets": [
+      0.8669,
+      1.7128,
+      2.5248
+    ],
+    "points": [
+      {
+        "target_bpp": 0.8669,
+        "max_error_pct": 1.955,
+        "within_3pct": true
+      },
+      {
+        "target_bpp": 1.7128,
+        "max_error_pct": 2.608,
+        "within_3pct": true
+      },
+      {
+        "target_bpp": 2.5248,
+        "max_error_pct": 2.79,
+        "within_3pct": true
+      }
+    ]
+  }
+]

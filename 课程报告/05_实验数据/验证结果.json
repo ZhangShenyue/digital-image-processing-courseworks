@@ -1,0 +1,16 @@
+{
+  "image": "Mandrill",
+  "shape": [
+    512,
+    512
+  ],
+  "dct_idct_max_abs_error": 7.105427357601002e-14,
+  "dct_idct_psnr": "Infinity(完全一致)",
+  "dwt_idwt_max_abs_error": 0,
+  "dwt_idwt_psnr": "Infinity(完全一致)",
+  "dct_coding_coeff_exact": true,
+  "dct_coding_psnr": 58.89671636407066,
+  "dwt_coding_coeff_exact": true,
+  "dwt_coding_psnr": 56.62820348814047,
+  "ok": true
+}

@@ -1,0 +1,3 @@
+﻿image,dct_energy_top1pct,dct_energy_top5pct,dct_energy_top10pct,dwt_LL_energy_share,dwt_detail_energy_share,dwt_L3_detail_share,dwt_L2_detail_share,dwt_L1_detail_share
+Mandrill,0.9692,0.9817,0.9879,0.9625,0.0375,0.0087,0.0126,0.0162
+Peppers,0.9905,0.9972,0.9985,0.9806,0.0194,0.01,0.0055,0.0039

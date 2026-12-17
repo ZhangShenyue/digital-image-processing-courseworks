@@ -1,0 +1,19 @@
+﻿image,target_bpp,algo,algo_name,param,actual_bpp,psnr,ssim,bytes,enc_time_ms,dec_time_ms
+Mandrill,1.125,dct_uniform,DCT 均匀量化,Q48,1.0896,27.469,0.8429,35703,34.75,80.04
+Mandrill,1.125,dct_jpeg,DCT JPEG 量化,QF30,1.1394,26.435,0.8484,37336,35.39,81.5
+Mandrill,1.125,dct_adaptive,DCT 自适应量化,Q064,1.1029,26.755,0.7945,36141,33.51,71.62
+Mandrill,2.8955,dct_uniform,DCT 均匀量化,Q12,2.8726,37.46,0.9754,94130,82.86,213.77
+Mandrill,2.8955,dct_jpeg,DCT JPEG 量化,QF82,2.8429,33.231,0.9545,93157,284.76,692.62
+Mandrill,2.8955,dct_adaptive,DCT 自适应量化,Q014,2.8888,36.442,0.9588,94660,79.29,192.26
+Mandrill,4.6661,dct_uniform,DCT 均匀量化,Q4,4.4913,46.598,0.9967,147172,118.2,324.34
+Mandrill,4.6661,dct_jpeg,DCT JPEG 量化,QF95,4.7924,42.403,0.9917,157037,114.18,323.72
+Mandrill,4.6661,dct_adaptive,DCT 自适应量化,Q04,4.7613,46.323,0.9949,156019,502.31,1269.03
+Peppers,0.5067,dct_uniform,DCT 均匀量化,Q40,0.5039,32.832,0.8393,16513,18.07,35.48
+Peppers,0.5067,dct_jpeg,DCT JPEG 量化,QF20,0.4683,32.436,0.8428,15344,17.76,34.79
+Peppers,0.5067,dct_adaptive,DCT 自适应量化,Q064,0.4968,30.794,0.7811,16278,17.53,29.19
+Peppers,1.7082,dct_uniform,DCT 均匀量化,Q10,1.7575,39.47,0.9523,57590,50.07,123.08
+Peppers,1.7082,dct_jpeg,DCT JPEG 量化,QF83,1.7386,37.192,0.9263,56969,49.69,105.63
+Peppers,1.7082,dct_adaptive,DCT 自适应量化,Q010,1.6834,38.285,0.93,55162,45.64,106.69
+Peppers,2.9098,dct_uniform,DCT 均匀量化,Q4,3.0735,46.646,0.9901,100714,88.23,226.34
+Peppers,2.9098,dct_jpeg,DCT JPEG 量化,QF94,3.058,41.62,0.9701,100203,78.81,204.9
+Peppers,2.9098,dct_adaptive,DCT 自适应量化,Q04,2.9692,44.46,0.9812,97294,81.09,203.58

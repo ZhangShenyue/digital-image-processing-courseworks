@@ -1,0 +1,149 @@
+﻿image,algo,algo_name,param,param_value,bytes,bpp,psnr,ssim,enc_time_ms,dec_time_ms,file
+Mandrill,dct_uniform,DCT 均匀量化,Q1,1.0,216015,6.5923,58.897,0.9998,150.25,1579.01,03_压缩文件/DCT_均匀量化/Mandrill_Q1.dipz
+Mandrill,dct_uniform,DCT 均匀量化,Q2,2.0,181172,5.5289,51.95,0.999,459.24,1459.03,03_压缩文件/DCT_均匀量化/Mandrill_Q2.dipz
+Mandrill,dct_uniform,DCT 均匀量化,Q4,4.0,147172,4.4913,46.598,0.9967,118.2,324.34,03_压缩文件/DCT_均匀量化/Mandrill_Q4.dipz
+Mandrill,dct_uniform,DCT 均匀量化,Q6,6.0,127460,3.8898,43.233,0.993,106.31,1009.51,03_压缩文件/DCT_均匀量化/Mandrill_Q6.dipz
+Mandrill,dct_uniform,DCT 均匀量化,Q8,8.0,113522,3.4644,40.823,0.988,390.1,730.46,03_压缩文件/DCT_均匀量化/Mandrill_Q8.dipz
+Mandrill,dct_uniform,DCT 均匀量化,Q12,12.0,94130,2.8726,37.46,0.9754,82.86,213.77,03_压缩文件/DCT_均匀量化/Mandrill_Q12.dipz
+Mandrill,dct_uniform,DCT 均匀量化,Q16,16.0,80387,2.4532,35.144,0.9606,72.28,177.91,03_压缩文件/DCT_均匀量化/Mandrill_Q16.dipz
+Mandrill,dct_uniform,DCT 均匀量化,Q24,24.0,62276,1.9005,32.102,0.9304,57.19,135.74,03_压缩文件/DCT_均匀量化/Mandrill_Q24.dipz
+Mandrill,dct_uniform,DCT 均匀量化,Q32,32.0,50418,1.5386,30.088,0.8999,48.75,113.73,03_压缩文件/DCT_均匀量化/Mandrill_Q32.dipz
+Mandrill,dct_uniform,DCT 均匀量化,Q48,48.0,35703,1.0896,27.469,0.8429,34.75,80.04,03_压缩文件/DCT_均匀量化/Mandrill_Q48.dipz
+Mandrill,dct_uniform,DCT 均匀量化,Q64,64.0,27013,0.8244,25.775,0.7928,26.47,61.92,03_压缩文件/DCT_均匀量化/Mandrill_Q64.dipz
+Mandrill,dct_uniform,DCT 均匀量化,Q96,96.0,17179,0.5243,23.62,0.7008,19.0,40.9,03_压缩文件/DCT_均匀量化/Mandrill_Q96.dipz
+Peppers,dct_uniform,DCT 均匀量化,Q1,1.0,169524,5.1735,58.912,0.9994,131.64,358.49,03_压缩文件/DCT_均匀量化/Peppers_Q1.dipz
+Peppers,dct_uniform,DCT 均匀量化,Q2,2.0,134226,4.0963,51.947,0.997,114.52,294.94,03_压缩文件/DCT_均匀量化/Peppers_Q2.dipz
+Peppers,dct_uniform,DCT 均匀量化,Q4,4.0,100714,3.0735,46.646,0.9901,88.23,226.34,03_压缩文件/DCT_均匀量化/Peppers_Q4.dipz
+Peppers,dct_uniform,DCT 均匀量化,Q6,6.0,81583,2.4897,43.343,0.9792,73.61,181.57,03_压缩文件/DCT_均匀量化/Peppers_Q6.dipz
+Peppers,dct_uniform,DCT 均匀量化,Q8,8.0,67990,2.0749,41.08,0.966,60.76,149.88,03_压缩文件/DCT_均匀量化/Peppers_Q8.dipz
+Peppers,dct_uniform,DCT 均匀量化,Q12,12.0,49728,1.5176,38.271,0.9389,43.04,104.34,03_压缩文件/DCT_均匀量化/Peppers_Q12.dipz
+Peppers,dct_uniform,DCT 均匀量化,Q16,16.0,38817,1.1846,36.622,0.9148,32.73,81.13,03_压缩文件/DCT_均匀量化/Peppers_Q16.dipz
+Peppers,dct_uniform,DCT 均匀量化,Q24,24.0,26653,0.8134,34.782,0.8797,24.92,54.42,03_压缩文件/DCT_均匀量化/Peppers_Q24.dipz
+Peppers,dct_uniform,DCT 均匀量化,Q32,32.0,20186,0.616,33.667,0.857,20.34,42.09,03_压缩文件/DCT_均匀量化/Peppers_Q32.dipz
+Peppers,dct_uniform,DCT 均匀量化,Q48,48.0,14294,0.4362,32.09,0.8239,16.71,31.89,03_压缩文件/DCT_均匀量化/Peppers_Q48.dipz
+Peppers,dct_uniform,DCT 均匀量化,Q64,64.0,11318,0.3454,30.907,0.7969,14.44,27.14,03_压缩文件/DCT_均匀量化/Peppers_Q64.dipz
+Peppers,dct_uniform,DCT 均匀量化,Q96,96.0,7880,0.2405,29.103,0.7488,12.08,21.66,03_压缩文件/DCT_均匀量化/Peppers_Q96.dipz
+Mandrill,dct_jpeg,DCT JPEG 量化,QF5,5.0,8299,0.2533,21.519,0.5602,13.05,24.4,03_压缩文件/DCT_JPEG量化/Mandrill_QF5.dipz
+Mandrill,dct_jpeg,DCT JPEG 量化,QF10,10.0,15922,0.4859,23.424,0.705,18.22,37.92,03_压缩文件/DCT_JPEG量化/Mandrill_QF10.dipz
+Mandrill,dct_jpeg,DCT JPEG 量化,QF20,20.0,27681,0.8448,25.264,0.8045,27.06,62.36,03_压缩文件/DCT_JPEG量化/Mandrill_QF20.dipz
+Mandrill,dct_jpeg,DCT JPEG 量化,QF30,30.0,37336,1.1394,26.435,0.8484,35.39,81.5,03_压缩文件/DCT_JPEG量化/Mandrill_QF30.dipz
+Mandrill,dct_jpeg,DCT JPEG 量化,QF40,40.0,45420,1.3861,27.378,0.8747,41.68,99.27,03_压缩文件/DCT_JPEG量化/Mandrill_QF40.dipz
+Mandrill,dct_jpeg,DCT JPEG 量化,QF50,50.0,52644,1.6066,28.227,0.8935,47.08,111.12,03_压缩文件/DCT_JPEG量化/Mandrill_QF50.dipz
+Mandrill,dct_jpeg,DCT JPEG 量化,QF60,60.0,60283,1.8397,29.148,0.9101,55.44,126.4,03_压缩文件/DCT_JPEG量化/Mandrill_QF60.dipz
+Mandrill,dct_jpeg,DCT JPEG 量化,QF70,70.0,71032,2.1677,30.473,0.9284,60.56,147.69,03_压缩文件/DCT_JPEG量化/Mandrill_QF70.dipz
+Mandrill,dct_jpeg,DCT JPEG 量化,QF80,80.0,88705,2.7071,32.595,0.9495,71.93,180.32,03_压缩文件/DCT_JPEG量化/Mandrill_QF80.dipz
+Mandrill,dct_jpeg,DCT JPEG 量化,QF90,90.0,122346,3.7337,37.097,0.9767,93.41,251.84,03_压缩文件/DCT_JPEG量化/Mandrill_QF90.dipz
+Mandrill,dct_jpeg,DCT JPEG 量化,QF95,95.0,157037,4.7924,42.403,0.9917,114.18,323.72,03_压缩文件/DCT_JPEG量化/Mandrill_QF95.dipz
+Mandrill,dct_jpeg,DCT JPEG 量化,QF100,100.0,216010,6.5921,58.897,0.9998,147.88,445.29,03_压缩文件/DCT_JPEG量化/Mandrill_QF100.dipz
+Peppers,dct_jpeg,DCT JPEG 量化,QF5,5.0,5556,0.1696,27.173,0.7029,11.15,17.7,03_压缩文件/DCT_JPEG量化/Peppers_QF5.dipz
+Peppers,dct_jpeg,DCT JPEG 量化,QF10,10.0,9417,0.2874,30.139,0.7873,13.58,24.36,03_压缩文件/DCT_JPEG量化/Peppers_QF10.dipz
+Peppers,dct_jpeg,DCT JPEG 量化,QF20,20.0,15344,0.4683,32.436,0.8428,17.76,34.79,03_压缩文件/DCT_JPEG量化/Peppers_QF20.dipz
+Peppers,dct_jpeg,DCT JPEG 量化,QF30,30.0,20299,0.6195,33.539,0.8658,21.37,43.1,03_压缩文件/DCT_JPEG量化/Peppers_QF30.dipz
+Peppers,dct_jpeg,DCT JPEG 量化,QF40,40.0,24737,0.7549,34.214,0.8792,23.86,49.78,03_压缩文件/DCT_JPEG量化/Peppers_QF40.dipz
+Peppers,dct_jpeg,DCT JPEG 量化,QF50,50.0,28856,0.8806,34.771,0.8895,26.91,57.86,03_压缩文件/DCT_JPEG量化/Peppers_QF50.dipz
+Peppers,dct_jpeg,DCT JPEG 量化,QF60,60.0,33411,1.0196,35.287,0.8983,30.05,66.81,03_压缩文件/DCT_JPEG量化/Peppers_QF60.dipz
+Peppers,dct_jpeg,DCT JPEG 量化,QF70,70.0,39892,1.2174,35.932,0.9085,36.29,318.64,03_压缩文件/DCT_JPEG量化/Peppers_QF70.dipz
+Peppers,dct_jpeg,DCT JPEG 量化,QF80,80.0,51356,1.5673,36.789,0.9207,168.91,363.03,03_压缩文件/DCT_JPEG量化/Peppers_QF80.dipz
+Peppers,dct_jpeg,DCT JPEG 量化,QF90,90.0,78002,2.3804,38.856,0.9466,246.36,540.57,03_压缩文件/DCT_JPEG量化/Peppers_QF90.dipz
+Peppers,dct_jpeg,DCT JPEG 量化,QF95,95.0,108540,3.3124,42.815,0.9768,338.39,844.45,03_压缩文件/DCT_JPEG量化/Peppers_QF95.dipz
+Peppers,dct_jpeg,DCT JPEG 量化,QF100,100.0,169519,5.1733,58.912,0.9994,547.49,1408.98,03_压缩文件/DCT_JPEG量化/Peppers_QF100.dipz
+Mandrill,dct_adaptive,DCT 自适应量化,Q04,4.0,156019,4.7613,46.323,0.9949,502.31,1269.03,03_压缩文件/DCT_自适应量化/Mandrill_Q04.dipz
+Mandrill,dct_adaptive,DCT 自适应量化,Q06,6.0,136139,4.1546,43.064,0.9895,438.26,1123.29,03_压缩文件/DCT_自适应量化/Mandrill_Q06.dipz
+Mandrill,dct_adaptive,DCT 自适应量化,Q08,8.0,121465,3.7068,40.715,0.9826,98.67,254.77,03_压缩文件/DCT_自适应量化/Mandrill_Q08.dipz
+Mandrill,dct_adaptive,DCT 自适应量化,Q012,12.0,101862,3.1086,37.582,0.9668,86.27,214.43,03_压缩文件/DCT_自适应量化/Mandrill_Q012.dipz
+Mandrill,dct_adaptive,DCT 自适应量化,Q016,16.0,88437,2.6989,35.492,0.9508,79.77,181.87,03_压缩文件/DCT_自适应量化/Mandrill_Q016.dipz
+Mandrill,dct_adaptive,DCT 自适应量化,Q024,24.0,70540,2.1527,32.725,0.9196,63.26,145.41,03_压缩文件/DCT_自适应量化/Mandrill_Q024.dipz
+Mandrill,dct_adaptive,DCT 自适应量化,Q032,32.0,59144,1.8049,30.879,0.8906,53.62,122.04,03_压缩文件/DCT_自适应量化/Mandrill_Q032.dipz
+Mandrill,dct_adaptive,DCT 自适应量化,Q048,48.0,44799,1.3672,28.414,0.8394,41.17,90.67,03_压缩文件/DCT_自适应量化/Mandrill_Q048.dipz
+Mandrill,dct_adaptive,DCT 自适应量化,Q064,64.0,36141,1.1029,26.755,0.7945,33.51,71.62,03_压缩文件/DCT_自适应量化/Mandrill_Q064.dipz
+Peppers,dct_adaptive,DCT 自适应量化,Q04,4.0,97294,2.9692,44.46,0.9812,81.09,203.58,03_压缩文件/DCT_自适应量化/Peppers_Q04.dipz
+Peppers,dct_adaptive,DCT 自适应量化,Q06,6.0,77501,2.3651,41.466,0.9638,64.38,161.11,03_压缩文件/DCT_自适应量化/Peppers_Q06.dipz
+Peppers,dct_adaptive,DCT 自适应量化,Q08,8.0,64508,1.9686,39.583,0.9462,54.59,126.57,03_压缩文件/DCT_自适应量化/Peppers_Q08.dipz
+Peppers,dct_adaptive,DCT 自适应量化,Q012,12.0,48272,1.4731,37.354,0.9158,41.53,91.07,03_压缩文件/DCT_自适应量化/Peppers_Q012.dipz
+Peppers,dct_adaptive,DCT 自适应量化,Q016,16.0,38925,1.1879,36.088,0.893,33.23,71.97,03_压缩文件/DCT_自适应量化/Peppers_Q016.dipz
+Peppers,dct_adaptive,DCT 自适应量化,Q024,24.0,29296,0.894,34.57,0.8636,26.47,53.29,03_压缩文件/DCT_自适应量化/Peppers_Q024.dipz
+Peppers,dct_adaptive,DCT 自适应量化,Q032,32.0,24263,0.7404,33.521,0.8429,23.3,43.64,03_压缩文件/DCT_自适应量化/Peppers_Q032.dipz
+Peppers,dct_adaptive,DCT 自适应量化,Q048,48.0,19122,0.5836,31.961,0.8078,19.85,34.01,03_压缩文件/DCT_自适应量化/Peppers_Q048.dipz
+Peppers,dct_adaptive,DCT 自适应量化,Q064,64.0,16278,0.4968,30.794,0.7811,17.53,29.19,03_压缩文件/DCT_自适应量化/Peppers_Q064.dipz
+Mandrill,dwt_haar,DWT 小波量化,Q2,2.0,190042,5.7996,51.609,0.999,156.47,399.29,03_压缩文件/DWT_小波量化/Mandrill_Q2.dipz
+Mandrill,dwt_haar,DWT 小波量化,Q4,4.0,154477,4.7143,46.515,0.9968,136.76,336.81,03_压缩文件/DWT_小波量化/Mandrill_Q4.dipz
+Mandrill,dwt_haar,DWT 小波量化,Q6,6.0,133892,4.0861,43.233,0.993,124.61,288.69,03_压缩文件/DWT_小波量化/Mandrill_Q6.dipz
+Mandrill,dwt_haar,DWT 小波量化,Q8,8.0,119709,3.6532,40.808,0.988,114.32,264.54,03_压缩文件/DWT_小波量化/Mandrill_Q8.dipz
+Mandrill,dwt_haar,DWT 小波量化,Q12,12.0,99520,3.0371,37.449,0.975,95.44,221.63,03_压缩文件/DWT_小波量化/Mandrill_Q12.dipz
+Mandrill,dwt_haar,DWT 小波量化,Q16,16.0,85219,2.6007,35.116,0.9596,82.62,190.15,03_压缩文件/DWT_小波量化/Mandrill_Q16.dipz
+Mandrill,dwt_haar,DWT 小波量化,Q24,24.0,65900,2.0111,31.944,0.9258,66.1,146.82,03_压缩文件/DWT_小波量化/Mandrill_Q24.dipz
+Mandrill,dwt_haar,DWT 小波量化,Q32,32.0,53517,1.6332,29.859,0.8923,55.02,118.86,03_压缩文件/DWT_小波量化/Mandrill_Q32.dipz
+Mandrill,dwt_haar,DWT 小波量化,Q48,48.0,38289,1.1685,27.129,0.8313,41.24,84.35,03_压缩文件/DWT_小波量化/Mandrill_Q48.dipz
+Mandrill,dwt_haar,DWT 小波量化,Q64,64.0,29121,0.8887,25.372,0.777,33.39,63.42,03_压缩文件/DWT_小波量化/Mandrill_Q64.dipz
+Peppers,dwt_haar,DWT 小波量化,Q2,2.0,144509,4.4101,51.615,0.997,133.56,309.87,03_压缩文件/DWT_小波量化/Peppers_Q2.dipz
+Peppers,dwt_haar,DWT 小波量化,Q4,4.0,108789,3.32,46.527,0.9901,106.53,241.39,03_压缩文件/DWT_小波量化/Peppers_Q4.dipz
+Peppers,dwt_haar,DWT 小波量化,Q6,6.0,89131,2.7201,43.303,0.9791,89.32,196.22,03_压缩文件/DWT_小波量化/Peppers_Q6.dipz
+Peppers,dwt_haar,DWT 小波量化,Q8,8.0,75208,2.2952,40.983,0.9656,73.72,163.4,03_压缩文件/DWT_小波量化/Peppers_Q8.dipz
+Peppers,dwt_haar,DWT 小波量化,Q12,12.0,55226,1.6854,38.122,0.9363,53.6,117.92,03_压缩文件/DWT_小波量化/Peppers_Q12.dipz
+Peppers,dwt_haar,DWT 小波量化,Q16,16.0,43259,1.3202,36.448,0.911,40.85,90.56,03_压缩文件/DWT_小波量化/Peppers_Q16.dipz
+Peppers,dwt_haar,DWT 小波量化,Q24,24.0,30471,0.9299,34.443,0.8743,31.06,62.62,03_压缩文件/DWT_小波量化/Peppers_Q24.dipz
+Peppers,dwt_haar,DWT 小波量化,Q32,32.0,24480,0.7471,33.253,0.8512,27.4,50.37,03_压缩文件/DWT_小波量化/Peppers_Q32.dipz
+Peppers,dwt_haar,DWT 小波量化,Q48,48.0,18070,0.5515,31.607,0.8195,22.54,36.96,03_压缩文件/DWT_小波量化/Peppers_Q48.dipz
+Peppers,dwt_haar,DWT 小波量化,Q64,64.0,14563,0.4444,30.413,0.7946,20.0,30.24,03_压缩文件/DWT_小波量化/Peppers_Q64.dipz
+Mandrill,dwt_haar,DWT 小波量化,L1_Q4,4.0,186284,5.6849,47.603,0.9974,465.51,1515.75,03_压缩文件/DWT_小波量化/Mandrill_L1_Q4.dipz
+Mandrill,dwt_haar,DWT 小波量化,L1_Q8,8.0,150650,4.5975,41.755,0.9902,422.41,1229.97,03_压缩文件/DWT_小波量化/Mandrill_L1_Q8.dipz
+Mandrill,dwt_haar,DWT 小波量化,L1_Q16,16.0,113954,3.4776,36.004,0.967,344.36,927.87,03_压缩文件/DWT_小波量化/Mandrill_L1_Q16.dipz
+Mandrill,dwt_haar,DWT 小波量化,L1_Q24,24.0,92917,2.8356,32.901,0.9413,290.35,769.03,03_压缩文件/DWT_小波量化/Mandrill_L1_Q24.dipz
+Mandrill,dwt_haar,DWT 小波量化,L1_Q32,32.0,78647,2.4001,30.846,0.9168,258.39,176.46,03_压缩文件/DWT_小波量化/Mandrill_L1_Q32.dipz
+Mandrill,dwt_haar,DWT 小波量化,L2_Q4,4.0,162338,4.9542,46.524,0.9968,133.28,349.95,03_压缩文件/DWT_小波量化/Mandrill_L2_Q4.dipz
+Mandrill,dwt_haar,DWT 小波量化,L2_Q8,8.0,127513,3.8914,41.068,0.9885,106.49,278.5,03_压缩文件/DWT_小波量化/Mandrill_L2_Q8.dipz
+Mandrill,dwt_haar,DWT 小波量化,L2_Q16,16.0,92764,2.8309,35.28,0.961,80.05,203.54,03_压缩文件/DWT_小波量化/Mandrill_L2_Q16.dipz
+Mandrill,dwt_haar,DWT 小波量化,L2_Q24,24.0,73280,2.2363,32.137,0.9288,65.22,157.5,03_压缩文件/DWT_小波量化/Mandrill_L2_Q24.dipz
+Mandrill,dwt_haar,DWT 小波量化,L2_Q32,32.0,60557,1.8481,30.056,0.8976,56.57,130.14,03_压缩文件/DWT_小波量化/Mandrill_L2_Q32.dipz
+Peppers,dwt_haar,DWT 小波量化,L1_Q4,4.0,149147,4.5516,47.626,0.992,113.77,321.84,03_压缩文件/DWT_小波量化/Peppers_L1_Q4.dipz
+Peppers,dwt_haar,DWT 小波量化,L1_Q8,8.0,113056,3.4502,41.941,0.9716,290.23,888.88,03_压缩文件/DWT_小波量化/Peppers_L1_Q8.dipz
+Peppers,dwt_haar,DWT 小波量化,L1_Q16,16.0,75550,2.3056,37.379,0.9274,226.53,181.46,03_压缩文件/DWT_小波量化/Peppers_L1_Q16.dipz
+Peppers,dwt_haar,DWT 小波量化,L1_Q24,24.0,59123,1.8043,35.483,0.8982,53.29,126.0,03_压缩文件/DWT_小波量化/Peppers_L1_Q24.dipz
+Peppers,dwt_haar,DWT 小波量化,L1_Q32,32.0,51017,1.5569,34.278,0.8775,51.36,109.32,03_压缩文件/DWT_小波量化/Peppers_L1_Q32.dipz
+Peppers,dwt_haar,DWT 小波量化,L2_Q4,4.0,116869,3.5666,46.545,0.9903,115.72,267.99,03_压缩文件/DWT_小波量化/Peppers_L2_Q4.dipz
+Peppers,dwt_haar,DWT 小波量化,L2_Q8,8.0,82954,2.5316,41.255,0.9669,263.57,274.03,03_压缩文件/DWT_小波量化/Peppers_L2_Q8.dipz
+Peppers,dwt_haar,DWT 小波量化,L2_Q16,16.0,50377,1.5374,36.659,0.9149,66.92,159.2,03_压缩文件/DWT_小波量化/Peppers_L2_Q16.dipz
+Peppers,dwt_haar,DWT 小波量化,L2_Q24,24.0,36923,1.1268,34.742,0.8819,132.26,213.69,03_压缩文件/DWT_小波量化/Peppers_L2_Q24.dipz
+Peppers,dwt_haar,DWT 小波量化,L2_Q32,32.0,30330,0.9256,33.577,0.8615,108.87,237.81,03_压缩文件/DWT_小波量化/Peppers_L2_Q32.dipz
+Mandrill,dwt_haar,DWT 小波量化,L3_Q16_W0.5,16.0,118545,3.6177,40.861,0.988,108.11,260.0,03_压缩文件/DWT_小波量化/Mandrill_L3_Q16_W0.5.dipz
+Mandrill,dwt_haar,DWT 小波量化,L3_Q16_W1,16.0,85219,2.6007,35.116,0.9596,79.42,185.87,03_压缩文件/DWT_小波量化/Mandrill_L3_Q16_W1.dipz
+Mandrill,dwt_haar,DWT 小波量化,L3_Q16_W2,16.0,54361,1.659,29.875,0.8926,53.01,118.49,03_压缩文件/DWT_小波量化/Mandrill_L3_Q16_W2.dipz
+Peppers,dwt_haar,DWT 小波量化,L3_Q16_W0.5,16.0,73788,2.2518,41.038,0.9656,70.86,162.6,03_压缩文件/DWT_小波量化/Peppers_L3_Q16_W0.5.dipz
+Peppers,dwt_haar,DWT 小波量化,L3_Q16_W1,16.0,43259,1.3202,36.448,0.911,41.32,92.25,03_压缩文件/DWT_小波量化/Peppers_L3_Q16_W1.dipz
+Peppers,dwt_haar,DWT 小波量化,L3_Q16_W2,16.0,25450,0.7767,33.287,0.852,29.59,52.56,03_压缩文件/DWT_小波量化/Peppers_L3_Q16_W2.dipz
+Mandrill,dct_uniform,DCT 均匀量化,Q3,3.0,161378,4.9249,48.924,0.9981,119.54,343.33,03_压缩文件/DCT_均匀量化/Mandrill_Q3.dipz
+Mandrill,dct_uniform,DCT 均匀量化,Q10,10.0,102832,3.1382,38.963,0.982,86.52,228.73,03_压缩文件/DCT_均匀量化/Mandrill_Q10.dipz
+Mandrill,dct_uniform,DCT 均匀量化,Q20,20.0,70207,2.1425,33.427,0.9454,62.25,154.46,03_压缩文件/DCT_均匀量化/Mandrill_Q20.dipz
+Mandrill,dct_uniform,DCT 均匀量化,Q40,40.0,42020,1.2823,28.611,0.8706,39.96,93.21,03_压缩文件/DCT_均匀量化/Mandrill_Q40.dipz
+Peppers,dct_uniform,DCT 均匀量化,Q3,3.0,114859,3.5052,48.931,0.9941,98.2,254.83,03_压缩文件/DCT_均匀量化/Peppers_Q3.dipz
+Peppers,dct_uniform,DCT 均匀量化,Q10,10.0,57590,1.7575,39.47,0.9523,50.07,123.08,03_压缩文件/DCT_均匀量化/Peppers_Q10.dipz
+Peppers,dct_uniform,DCT 均匀量化,Q20,20.0,31725,0.9682,35.552,0.8955,28.39,64.0,03_压缩文件/DCT_均匀量化/Peppers_Q20.dipz
+Peppers,dct_uniform,DCT 均匀量化,Q40,40.0,16513,0.5039,32.832,0.8393,18.07,35.48,03_压缩文件/DCT_均匀量化/Peppers_Q40.dipz
+Mandrill,dct_jpeg,DCT JPEG 量化,QF75,75.0,78077,2.3827,31.341,0.9379,63.78,159.82,03_压缩文件/DCT_JPEG量化/Mandrill_QF75.dipz
+Mandrill,dct_jpeg,DCT JPEG 量化,QF85,85.0,101558,3.0993,34.339,0.9623,81.05,207.43,03_压缩文件/DCT_JPEG量化/Mandrill_QF85.dipz
+Mandrill,dct_jpeg,DCT JPEG 量化,QF92,92.0,131121,4.0015,38.72,0.9827,100.11,272.74,03_压缩文件/DCT_JPEG量化/Mandrill_QF92.dipz
+Mandrill,dct_jpeg,DCT JPEG 量化,QF94,94.0,148081,4.5191,40.985,0.9889,110.26,301.45,03_压缩文件/DCT_JPEG量化/Mandrill_QF94.dipz
+Mandrill,dct_jpeg,DCT JPEG 量化,QF97,97.0,181297,5.5327,46.548,0.9967,132.86,371.96,03_压缩文件/DCT_JPEG量化/Mandrill_QF97.dipz
+Peppers,dct_jpeg,DCT JPEG 量化,QF75,75.0,44273,1.3511,36.288,0.9137,38.42,83.22,03_压缩文件/DCT_JPEG量化/Peppers_QF75.dipz
+Peppers,dct_jpeg,DCT JPEG 量化,QF85,85.0,60535,1.8474,37.495,0.9301,49.63,114.6,03_压缩文件/DCT_JPEG量化/Peppers_QF85.dipz
+Peppers,dct_jpeg,DCT JPEG 量化,QF92,92.0,85042,2.5953,39.9,0.957,66.98,168.24,03_压缩文件/DCT_JPEG量化/Peppers_QF92.dipz
+Peppers,dct_jpeg,DCT JPEG 量化,QF94,94.0,100203,3.058,41.62,0.9701,78.81,204.9,03_压缩文件/DCT_JPEG量化/Peppers_QF94.dipz
+Peppers,dct_jpeg,DCT JPEG 量化,QF97,97.0,132893,4.0556,46.639,0.99,102.45,277.29,03_压缩文件/DCT_JPEG量化/Peppers_QF97.dipz
+Mandrill,dct_adaptive,DCT 自适应量化,Q010,10.0,110646,3.3766,38.972,0.975,92.16,233.68,03_压缩文件/DCT_自适应量化/Mandrill_Q010.dipz
+Mandrill,dct_adaptive,DCT 自适应量化,Q020,20.0,78371,2.3917,33.943,0.9351,69.09,159.82,03_压缩文件/DCT_自适应量化/Mandrill_Q020.dipz
+Peppers,dct_adaptive,DCT 自适应量化,Q010,10.0,55162,1.6834,38.285,0.93,45.64,106.69,03_压缩文件/DCT_自适应量化/Peppers_Q010.dipz
+Peppers,dct_adaptive,DCT 自适应量化,Q020,20.0,33016,1.0076,35.231,0.8767,29.65,60.14,03_压缩文件/DCT_自适应量化/Peppers_Q020.dipz
+Mandrill,dwt_haar,DWT 小波量化,Q10,10.0,108616,3.3147,38.972,0.9819,104.3,242.26,03_压缩文件/DWT_小波量化/Mandrill_Q10.dipz
+Mandrill,dwt_haar,DWT 小波量化,Q20,20.0,74334,2.2685,33.34,0.9428,70.89,165.14,03_压缩文件/DWT_小波量化/Mandrill_Q20.dipz
+Peppers,dwt_haar,DWT 小波量化,Q10,10.0,64074,1.9554,39.369,0.9508,62.83,136.23,03_压缩文件/DWT_小波量化/Peppers_Q10.dipz
+Peppers,dwt_haar,DWT 小波量化,Q20,20.0,35391,1.08,35.288,0.8902,36.43,72.64,03_压缩文件/DWT_小波量化/Peppers_Q20.dipz
+Mandrill,dct_uniform,DCT 均匀量化,Q14,14.0,86727,2.6467,36.204,0.9682,300.69,744.37,03_压缩文件/DCT_均匀量化/Mandrill_Q14.dipz
+Peppers,dct_uniform,DCT 均匀量化,Q14,14.0,43600,1.3306,37.35,0.9263,148.36,328.67,03_压缩文件/DCT_均匀量化/Peppers_Q14.dipz
+Mandrill,dct_jpeg,DCT JPEG 量化,QF82,82.0,93157,2.8429,33.231,0.9545,284.76,692.62,03_压缩文件/DCT_JPEG量化/Mandrill_QF82.dipz
+Mandrill,dct_jpeg,DCT JPEG 量化,QF83,83.0,96701,2.9511,33.571,0.957,294.92,715.81,03_压缩文件/DCT_JPEG量化/Mandrill_QF83.dipz
+Peppers,dct_jpeg,DCT JPEG 量化,QF82,82.0,54377,1.6595,37.048,0.9242,173.82,375.68,03_压缩文件/DCT_JPEG量化/Peppers_QF82.dipz
+Peppers,dct_jpeg,DCT JPEG 量化,QF83,83.0,56969,1.7386,37.192,0.9263,49.69,105.63,03_压缩文件/DCT_JPEG量化/Peppers_QF83.dipz
+Mandrill,dct_adaptive,DCT 自适应量化,Q014,14.0,94660,2.8888,36.442,0.9588,79.29,192.26,03_压缩文件/DCT_自适应量化/Mandrill_Q014.dipz
+Peppers,dct_adaptive,DCT 自适应量化,Q014,14.0,42989,1.3119,36.644,0.9036,37.52,80.32,03_压缩文件/DCT_自适应量化/Peppers_Q014.dipz
+Mandrill,dwt_haar,DWT 小波量化,Q14,14.0,91908,2.8048,36.171,0.9674,89.01,202.95,03_压缩文件/DWT_小波量化/Mandrill_Q14.dipz
+Peppers,dwt_haar,DWT 小波量化,Q14,14.0,48639,1.4843,37.181,0.9229,49.86,105.69,03_压缩文件/DWT_小波量化/Peppers_Q14.dipz
